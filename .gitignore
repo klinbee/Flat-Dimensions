@@ -1,3 +1,8 @@
 # Development
 .vscode/
 spyglass.json
+
+# Build
+build/
+.beet_cache/
+__pycache__/

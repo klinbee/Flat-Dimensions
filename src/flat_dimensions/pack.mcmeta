@@ -1,0 +1,45 @@
+{
+  "pack": {
+    "description": [
+      {
+        "text": "Flattens all Dimensions",
+        "color": "#aaff80"
+      },
+      "\n",
+      {
+        "text": "Made by ",
+        "color": "#AAAAAA"
+      },
+      {
+        "text": "Klinbee",
+        "color": "#ffbbbb"
+      }
+    ],
+    "pack_format": 15,
+    "min_format": 15,
+    "max_format": 999,
+    "supported_formats": [15, 999]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": [48, 999],
+        "min_format": 48,
+        "max_format": 999,
+        "directory": "overlay_1_21"
+      },
+      {
+        "formats": [88, 999],
+        "min_format": 88,
+        "max_format": 999,
+        "directory": "overlay_1_21_9"
+      },
+      {
+        "formats": [121, 999],
+        "min_format": 121,
+        "max_format": 999,
+        "directory": "overlay_26_3"
+      }
+    ]
+  }
+}
