@@ -1,0 +1,12 @@
+{
+  "": "Fix for https://github.com/klinbee/Flat-Dimensions/issues/4: flat land offset is capped at -0.53, so depth only reaches 0.97 at y=-64 and ~0.68 at y=-27, preventing deep_dark (depth=1.1) and ancient_city (y=-27) from generating. Adding +0.45 below y=0 restores deep_dark/ancient_city without changing terrain height.",
+  "type": "minecraft:add",
+  "argument1": "flat_dimensions:overworld/depth",
+  "argument2": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_y": -27,
+    "to_y": 0,
+    "from_value": 0.45,
+    "to_value": 0.0
+  }
+}

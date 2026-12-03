@@ -28,7 +28,7 @@
     "vegetation": "flat_dimensions:overworld/vegetation",
     "continents": "flat_dimensions:overworld/continents",
     "erosion": "flat_dimensions:overworld/erosion",
-    "depth": "flat_dimensions:overworld/depth",
+    "depth": "flat_dimensions:overworld/biome_depth",
     "ridges": "flat_dimensions:overworld/ridges",
     "preliminary_surface_level": "flat_dimensions:overworld/preliminary_surface_level",
     "final_density": "flat_dimensions:overworld/final_density",
