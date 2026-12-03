@@ -1,0 +1,23 @@
+{
+  "sea_level": 32,
+  "disable_mob_generation": false,
+  "legacy_random_source": true,
+  "default_block": "minecraft:netherrack",
+  "default_fluid": "minecraft:lava",
+  "noise": {
+    "min_y": 0,
+    "height": 128
+  },
+  "noise_router": {
+    "temperature": "flat_dimensions:nether/temperature",
+    "vegetation": "flat_dimensions:nether/vegetation",
+    "continents": 0,
+    "erosion": 0,
+    "depth": 0,
+    "ridges": 0,
+    "final_density": "flat_dimensions:nether/final_density",
+    "chunk_surface_level": 0
+  },
+  "spawn_target": [],
+  "material_rule": "flat_dimensions:nether"
+}

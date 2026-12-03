@@ -1,0 +1,6 @@
+{
+  "": "Increased accuracy for cave consideration (removing water/grass from them)",
+  "type": "minecraft:add",
+  "left": 0.33,
+  "right": "flat_dimensions:overworld/terrain/sloped_cheese"
+}

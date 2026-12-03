@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:add",
+  "left": "minecraft:overworld/ridges",
+  "right": 0
+}

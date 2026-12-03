@@ -1,0 +1,15 @@
+{
+  "": "Otherwise, hardcoded feature w/ ceiling check, needed to recreate",
+  "type": "minecraft:ore",
+  "size": 25,
+  "discard_chance_on_air_exposure": 0.6,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:air"
+      },
+      "state": "minecraft:glowstone"
+    }
+  ]
+}
