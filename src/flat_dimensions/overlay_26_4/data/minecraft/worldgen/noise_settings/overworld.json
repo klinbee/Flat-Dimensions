@@ -1,0 +1,106 @@
+{
+  "aquifers": {
+    "barrier": "flat_dimensions:overworld/aquifer/barrier",
+    "exclusion": {
+      "type": "minecraft:min",
+      "left": {
+        "type": "minecraft:sub",
+        "left": -0.225,
+        "right": "flat_dimensions:overworld/erosion"
+      },
+      "right": {
+        "type": "minecraft:max",
+        "left": {
+          "type": "minecraft:sub",
+          "left": "flat_dimensions:overworld/depth",
+          "right": 0.9
+        },
+        "right": 0.0
+      }
+    },
+    "fluid_level_floodedness": "flat_dimensions:overworld/aquifer/fluid_level_floodedness",
+    "fluid_level_spread": "flat_dimensions:overworld/aquifer/fluid_level_spread",
+    "lava": "flat_dimensions:overworld/aquifer/lava",
+    "surface_level": "flat_dimensions:overworld/preliminary_surface_level"
+  },
+  "sea_level": 63,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "temperature": "flat_dimensions:overworld/temperature",
+    "vegetation": "flat_dimensions:overworld/vegetation",
+    "continents": "flat_dimensions:overworld/continents",
+    "erosion": "flat_dimensions:overworld/erosion",
+    "depth": "flat_dimensions:overworld/biome_depth",
+    "ridges": "flat_dimensions:overworld/ridges",
+    "final_density": "flat_dimensions:overworld/final_density",
+    "chunk_surface_level": {
+      "type": "minecraft:upscale",
+      "input": "flat_dimensions:overworld/preliminary_surface_level",
+      "x": {
+        "cell_size": 16,
+        "mode": "interpolate_linear"
+      },
+      "y": {
+        "cell_size": 1,
+        "mode": "interpolate_linear"
+      },
+      "z": {
+        "cell_size": 16,
+        "mode": "interpolate_linear"
+      }
+    }
+  },
+  "spawn_target": [
+    {
+      "flat_dimensions:overworld/temperature": [
+        -1,
+        1
+      ],
+      "flat_dimensions:overworld/vegetation": [
+        -1,
+        1
+      ],
+      "flat_dimensions:overworld/continents": [
+        -0.11,
+        1
+      ],
+      "flat_dimensions:overworld/erosion": [
+        -1,
+        1
+      ],
+      "flat_dimensions:overworld/ridges": [
+        -1,
+        -0.16
+      ]
+    },
+    {
+      "flat_dimensions:overworld/temperature": [
+        -1,
+        1
+      ],
+      "flat_dimensions:overworld/vegetation": [
+        -1,
+        1
+      ],
+      "flat_dimensions:overworld/continents": [
+        -0.11,
+        1
+      ],
+      "flat_dimensions:overworld/erosion": [
+        -1,
+        1
+      ],
+      "flat_dimensions:overworld/ridges": [
+        0.16,
+        1
+      ]
+    }
+  ],
+  "material_rule": "minecraft:overworld"
+}

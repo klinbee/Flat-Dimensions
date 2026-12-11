@@ -39,6 +39,12 @@
         "min_format": 121,
         "max_format": 999,
         "directory": "overlay_26_3"
+      },
+      {
+        "formats": [128, 999],
+        "min_format": 128,
+        "max_format": 999,
+        "directory": "overlay_26_4"
       }
     ]
   }
